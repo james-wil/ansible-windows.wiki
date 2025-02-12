@@ -45,6 +45,10 @@ Add-WindowsCapability -Online -Name "OpenSSH.Server~~~~0.0.1.0"
 ```powershell
 Start-Service sshd
 ```
+I'd reccomend making this automatic
+```powershell
+Set-Service -Name sshd -StartupType Automatic
+```
 
 4. Connect via ssh
 Open up a powershell window on your host machine.
